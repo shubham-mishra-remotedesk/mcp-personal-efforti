@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "Efforti Name Resolver": {
+      "command": "C:\\Users\\shubhammishra_remote\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\uv",
+      "args": [
+        "--directory",
+        "D:\\MemoryCloud\\mcp-development",
+        "run",
+        "proxy_server.py"
+      ],
+      "env": {
+        "MCP_SERVER_URL": "http://localhost:8000/mcp",
+        "MCP_AUTH_TOKEN": "your-secret-token-here"
+      },
+      "transport": "stdio"
+    }
+  }
+}
